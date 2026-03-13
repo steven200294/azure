@@ -1,0 +1,29 @@
+# ============================================================
+# FICHIER EXEMPLE - Copier en terraform.tfvars et remplir
+# NE PAS committer terraform.tfvars dans Git !
+# ============================================================
+
+# Azure Authentication (obtenir via: az ad sp create-for-rbac)
+subscription_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+client_id       = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+client_secret   = "votre-client-secret"
+tenant_id       = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+
+# Paramètres généraux
+location     = "West Europe"
+project_name = "flaskapp"
+environment  = "dev"
+
+# VM
+vm_size        = "Standard_B1s"
+admin_username = "azureuser"
+admin_password = "VotreMotDePasse123!"
+
+# Base de données
+db_admin_login    = "dbadmin"
+db_admin_password = "VotreMotDePasseDB123!"
+db_sku            = "B_Standard_B1ms"
+
+# Sécurité réseau (remplacer par votre IP publique)
+# Pour trouver votre IP : curl ifconfig.me
+allowed_ssh_ip = "0.0.0.0/0"
